@@ -1,0 +1,366 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #181818;
+}
+
+header h2 {
+    color: #ff3434;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #ff3434;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.tagline {
+    color: #ff4545;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 90px);
+    margin: 25px 0;
+    font-weight: 900;
+}
+
+.description {
+    color: #bbbbbb;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    background: #ff3434;
+    color: white;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: white;
+    color: #ff3434;
+}
+
+.debates {
+    text-align: center;
+    padding: 70px 20px;
+    background: #191919;
+}
+
+.debates h2,
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.debate-card {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 35px;
+    border: 1px solid #ff3434;
+    border-radius: 12px;
+    background: #222222;
+}
+
+.debate-card span {
+    color: #ff4545;
+    font-weight: bold;
+}
+
+.debate-card h3 {
+    margin: 20px 0;
+}
+
+.debate-card p {
+    color: #bbbbbb;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #ff3434;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+
+.about {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about p {
+    color: #bbbbbb;
+    max-width: 550px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #181818;
+    color: #888888;
+}
+
+/* MULTIPLE DEBATE CARDS */
+
+.section-subtitle {
+    color: #aaaaaa;
+    margin-top: 12px;
+}
+
+.debate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.debate-card {
+    margin: 0;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.debate-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px rgba(255, 52, 52, 0.15);
+}
+
+.debate-card button {
+    margin-top: 10px;
+}
+
+.result {
+    color: #ff5555;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    .debate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+}
+
+/* =================================
+   THE RAGE ROOM - PREMIUM DESIGN
+================================= */
+
+body {
+    background:
+        radial-gradient(ellipse at 50% 0%, #351010 0%, #101010 48%);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* PREMIUM HEADER */
+
+header {
+    background: rgba(12, 12, 12, 0.92);
+    border-bottom: 1px solid rgba(255, 50, 50, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+header h2 {
+    letter-spacing: 2px;
+    font-weight: 900;
+    text-shadow: 0 0 15px rgba(255, 40, 40, 0.5);
+}
+
+/* HERO SECTION */
+
+.hero {
+    position: relative;
+    min-height: 85vh;
+    background:
+        radial-gradient(circle at center,
+        rgba(180, 20, 20, 0.20),
+        transparent 65%);
+}
+
+.hero h1 {
+    letter-spacing: -3px;
+    line-height: 1.05;
+    text-shadow: 0 0 35px rgba(255, 30, 30, 0.25);
+}
+
+.tagline {
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+/* PREMIUM BUTTONS */
+
+.btn {
+    border: 1px solid #ff4545;
+    box-shadow: 0 0 20px rgba(255, 30, 30, 0.25);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px rgba(255, 30, 30, 0.6);
+}
+
+/* DEBATE SECTION */
+
+.debates {
+    background: rgba(20, 20, 20, 0.8);
+    border-top: 1px solid #292020;
+}
+
+.debate-card {
+    background: linear-gradient(
+        145deg,
+        #242020,
+        #151515
+    );
+    border: 1px solid rgba(255, 60, 60, 0.25);
+    border-radius: 16px;
+    padding: 35px;
+    transition: all 0.35s ease;
+}
+
+.debate-card:hover {
+    border-color: #ff4545;
+    box-shadow: 0 10px 35px rgba(255, 30, 30, 0.18);
+    transform: translateY(-6px);
+}
+
+.debate-card h3 {
+    line-height: 1.4;
+    letter-spacing: 0.5px;
+}
+
+/* VOTING BUTTONS */
+
+.debate-card button {
+    border-radius: 7px;
+    transition: 0.25s ease;
+}
+
+.debate-card button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 40, 40, 0.4);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: #111111;
+    padding: 90px 20px;
+}
+
+.about h2 {
+    color: #ff4545;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #302020;
+    letter-spacing: 1px;
+}
+
+/* SMOOTH ANIMATIONS */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1,
+.hero .description,
+.hero .btn {
+    animation: appear 1s ease forwards;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .debate-card {
+        padding: 25px;
+    }
+
+    .tagline {
+        letter-spacing: 2px;
+    }
+}
